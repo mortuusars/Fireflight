@@ -26,7 +26,17 @@ public enum TorchType implements StringRepresentable {
           Config.Server.REDSTONE_TORCH_VELOCITY_MULTIPLIER,
           Config.Server.REDSTONE_TORCH_DAMAGE,
           Config.Server.REDSTONE_TORCH_WEAPON_DURABILITY_COST,
-          0.3F);
+          0.3F),
+    COPPER_TORCH("copper_torch",
+               Config.Server.COPPER_TORCH_VELOCITY_MULTIPLIER,
+               Config.Server.COPPER_TORCH_DAMAGE,
+               Config.Server.COPPER_TORCH_WEAPON_DURABILITY_COST,
+          0.4F),
+    CUPRIC_TORCH("cupric_torch",
+            Config.Server.COPPER_TORCH_VELOCITY_MULTIPLIER,
+            Config.Server.COPPER_TORCH_DAMAGE,
+            Config.Server.COPPER_TORCH_WEAPON_DURABILITY_COST,
+            0.5F);
 
     public static final Codec<TorchType> CODEC = StringRepresentable.fromEnum(TorchType::values);
 
@@ -73,6 +83,10 @@ public enum TorchType implements StringRepresentable {
             return SOUL_TORCH;
         else if (stack.is(Fireflight.Tags.Items.REDSTONE_TORCH))
             return REDSTONE_TORCH;
+        else if (stack.is(Fireflight.Tags.Items.COPPER_TORCH))
+            return COPPER_TORCH;
+        else if (stack.is(Fireflight.Tags.Items.CUPRIC_TORCH))
+            return CUPRIC_TORCH;
 
         return null;
     }

@@ -2,9 +2,7 @@ package io.github.mortuusars.fireflight.torch_shooting;
 
 import io.github.mortuusars.fireflight.Config;
 import io.github.mortuusars.fireflight.Fireflight;
-import io.github.mortuusars.fireflight.world.entity.RedstoneTorch;
-import io.github.mortuusars.fireflight.world.entity.SoulTorch;
-import io.github.mortuusars.fireflight.world.entity.Torch;
+import io.github.mortuusars.fireflight.world.entity.*;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
@@ -81,6 +79,8 @@ public class TorchShooting {
                       case TORCH -> new Torch(level, shooter, pickupStack);
                       case SOUL_TORCH -> new SoulTorch(level, shooter, pickupStack);
                       case REDSTONE_TORCH -> new RedstoneTorch(level, shooter, pickupStack);
+                      case COPPER_TORCH -> new CopperTorch(level, shooter, pickupStack);
+                      case CUPRIC_TORCH -> new CupricTorch(level, shooter, pickupStack);
                   };
                   projectile.setBaseDamage(type.getDamage());
                   return projectile;

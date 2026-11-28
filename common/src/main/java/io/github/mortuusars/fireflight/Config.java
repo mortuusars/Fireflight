@@ -34,6 +34,12 @@ public class Config {
         public static final ModConfigSpec.IntValue REDSTONE_TORCH_SLOWNESS_EFFECT_DURATION;
         public static final ModConfigSpec.IntValue REDSTONE_TORCH_WEAPON_DURABILITY_COST;
 
+        // Copper/cupric Torch
+        public static final ModConfigSpec.DoubleValue COPPER_TORCH_VELOCITY_MULTIPLIER;
+        public static final ModConfigSpec.DoubleValue COPPER_TORCH_DAMAGE;
+        public static final ModConfigSpec.IntValue COPPER_TORCH_POISON_EFFECT_DURATION;
+        public static final ModConfigSpec.IntValue COPPER_TORCH_WEAPON_DURABILITY_COST;
+
         static {
             ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
 
@@ -146,6 +152,30 @@ public class Config {
                 REDSTONE_TORCH_WEAPON_DURABILITY_COST = builder
                       .comment("Amount of durability Bow/Crossbow loses per torch shot.")
                       .defineInRange("weapon_durability_cost", 3, 1, Integer.MAX_VALUE);
+
+                builder.pop();
+            }
+
+            {
+                builder.push("copper_torch");
+                builder.comment("For Vanilla Backport and Caverns & Chasms");
+
+                COPPER_TORCH_VELOCITY_MULTIPLIER = builder
+                        .comment("Velocity multiplier of the copper/cupric torch projectile. 1.0 - same as arrow.")
+                        .defineInRange("velocity_multiplier", 0.5, 0.01, 10.0);
+
+                COPPER_TORCH_DAMAGE = builder
+                        .comment("Base damage of the copper/cupric torch projectile.")
+                        .defineInRange("torch_damage", 1.0, 0.01, 99);
+
+                COPPER_TORCH_POISON_EFFECT_DURATION = builder
+                        .comment("How long (in ticks) entity that has been hit by copper/cupric torch will have the poison debuff." +
+                                "Set to 0 to disable.")
+                        .defineInRange("wither_effect_duration", 100, 0, Integer.MAX_VALUE);
+
+                COPPER_TORCH_WEAPON_DURABILITY_COST = builder
+                        .comment("Amount of durability Bow/Crossbow loses per torch shot.")
+                        .defineInRange("weapon_durability_cost", 3, 1, Integer.MAX_VALUE);
 
                 builder.pop();
             }
