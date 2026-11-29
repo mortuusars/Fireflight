@@ -40,7 +40,7 @@ public class FireflightClient {
         }
 
         /**
-         * Ammo type. Torch - 0.1, Soul Torch - 0.2, Redstone Torch - 0.3. All other ammo - 0.0.
+         * Ammo type. Torch - 0.1, Soul Torch - 0.2, Redstone Torch - 0.3, etc. All other ammo - 0.0.
          */
         public static float getTorchType(ItemStack stack, ClientLevel level, LivingEntity entity, int seed) {
             if (entity instanceof Player player && !stack.is(Fireflight.Tags.Items.CANNOT_SHOOT_TORCHES)) {

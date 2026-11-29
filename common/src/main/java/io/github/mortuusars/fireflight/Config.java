@@ -119,7 +119,7 @@ public class Config {
 
                 SOUL_TORCH_DAMAGE = builder
                       .comment("Base damage of the soul torch projectile.")
-                      .defineInRange("torch_damage", 1.0, 0.01, 99);
+                      .defineInRange("damage", 1.0, 0.01, 99);
 
                 SOUL_TORCH_WITHER_EFFECT_DURATION = builder
                       .comment("How long (in ticks) entity that has been hit by soul torch will have the wither debuff." +
@@ -142,7 +142,7 @@ public class Config {
 
                 REDSTONE_TORCH_DAMAGE = builder
                       .comment("Base damage of the redstone torch projectile.")
-                      .defineInRange("torch_damage", 1.0, 0.01, 99);
+                      .defineInRange("damage", 1.0, 0.01, 99);
 
                 REDSTONE_TORCH_SLOWNESS_EFFECT_DURATION = builder
                       .comment("How long (in ticks) entity that has been hit by redstone torch will have the slowness debuff." +
@@ -166,12 +166,12 @@ public class Config {
 
                 COPPER_TORCH_DAMAGE = builder
                         .comment("Base damage of the copper/cupric torch projectile.")
-                        .defineInRange("torch_damage", 1.0, 0.01, 99);
+                        .defineInRange("damage", 1.0, 0.01, 99);
 
                 COPPER_TORCH_POISON_EFFECT_DURATION = builder
                         .comment("How long (in ticks) entity that has been hit by copper/cupric torch will have the poison debuff." +
                                 "Set to 0 to disable.")
-                        .defineInRange("wither_effect_duration", 100, 0, Integer.MAX_VALUE);
+                        .defineInRange("poison_effect_duration", 100, 0, Integer.MAX_VALUE);
 
                 COPPER_TORCH_WEAPON_DURABILITY_COST = builder
                         .comment("Amount of durability Bow/Crossbow loses per torch shot.")

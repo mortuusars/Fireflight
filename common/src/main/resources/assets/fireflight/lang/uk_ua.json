@@ -2,6 +2,8 @@
   "entity.fireflight.torch": "Смолоскип",
   "entity.fireflight.soul_torch": "Смолоскип душ",
   "entity.fireflight.redstone_torch": "Редстоуновий смолоскип",
+  "entity.fireflight.copper_torch": "Мідний смолоскип",
+  "entity.fireflight.cupric_torch": "Мідний смолоскип",
 
   "advancement.fireflight.shoot_torch.title": "Трохи менше ніж 299792458 м/с",
   "advancement.fireflight.shoot_torch.description": "Освітліть місцевість, вистріливши смолоскипом із відстані щонайменше 50 блоків",
@@ -26,6 +28,9 @@
 
   "fireflight.configuration.redstone_torch": "Редстоуновий смолоскип",
   "fireflight.configuration.slowness_effect_duration": "Тривалість ефекту сповільнення",
+
+  "fireflight.configuration.copper_torch": "Copper/Cupric Torch",
+  "fireflight.configuration.poison_effect_duration": "Slowness Effect Duration",,
 
   "fireflight.configuration.render_torch": "Відображення смолоскипа",
   "fireflight.configuration.render_torch_as_overlay": "Відображати смолоскип як оверлей"
