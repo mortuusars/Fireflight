@@ -1,9 +1,7 @@
 package io.github.mortuusars.fireflight;
 
 import io.github.mortuusars.fireflight.advancements.PlaceTorchFromProjectileTrigger;
-import io.github.mortuusars.fireflight.world.entity.RedstoneTorch;
-import io.github.mortuusars.fireflight.world.entity.SoulTorch;
-import io.github.mortuusars.fireflight.world.entity.Torch;
+import io.github.mortuusars.fireflight.world.entity.*;
 import io.github.mortuusars.fireflight.torch_shooting.TorchType;
 import io.github.mortuusars.mortaar.Register;
 import io.github.mortuusars.mortaar.Registrar;
@@ -51,6 +49,16 @@ public class Fireflight {
                     .sized(0.5F, 0.5F)
                     .fireImmune());
 
+        public static final Supplier<EntityType<CopperTorch>> COPPER_TORCH = REGISTRAR.entityType("copper_torch",
+                CopperTorch::new, MobCategory.MISC, true, builder -> builder
+                        .sized(0.5F, 0.5F)
+                        .fireImmune());
+
+        public static final Supplier<EntityType<CupricTorch>> CUPRIC_TORCH = REGISTRAR.entityType("cupric_torch",
+                CupricTorch::new, MobCategory.MISC, true, builder -> builder
+                        .sized(0.5F, 0.5F)
+                        .fireImmune());
+
         public static void init() {
         }
     }
@@ -68,6 +76,8 @@ public class Fireflight {
             public static final TagKey<Item> TORCH = TagKey.create(Registries.ITEM, Fireflight.resource("torches"));
             public static final TagKey<Item> SOUL_TORCH = TagKey.create(Registries.ITEM, Fireflight.resource("soul_torches"));
             public static final TagKey<Item> REDSTONE_TORCH = TagKey.create(Registries.ITEM, Fireflight.resource("redstone_torches"));
+            public static final TagKey<Item> COPPER_TORCH = TagKey.create(Registries.ITEM, Fireflight.resource("copper_torches"));
+            public static final TagKey<Item> CUPRIC_TORCH = TagKey.create(Registries.ITEM, Fireflight.resource("cupric_torches"));
 
             public static final TagKey<Item> CANNOT_SHOOT_TORCHES = TagKey.create(Registries.ITEM, Fireflight.resource("cannot_shoot_torches"));
         }

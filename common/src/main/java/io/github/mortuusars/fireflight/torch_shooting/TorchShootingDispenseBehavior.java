@@ -1,8 +1,6 @@
 package io.github.mortuusars.fireflight.torch_shooting;
 
-import io.github.mortuusars.fireflight.world.entity.RedstoneTorch;
-import io.github.mortuusars.fireflight.world.entity.SoulTorch;
-import io.github.mortuusars.fireflight.world.entity.Torch;
+import io.github.mortuusars.fireflight.world.entity.*;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Position;
 import net.minecraft.core.dispenser.BlockSource;
@@ -36,6 +34,8 @@ public class TorchShootingDispenseBehavior extends DefaultDispenseItemBehavior {
                               case TORCH -> new Torch(level, pos.x(), pos.y(), pos.z(), pickupStack);
                               case SOUL_TORCH -> new SoulTorch(level, pos.x(), pos.y(), pos.z(), pickupStack);
                               case REDSTONE_TORCH -> new RedstoneTorch(level, pos.x(), pos.y(), pos.z(), pickupStack);
+                              case COPPER_TORCH -> new CopperTorch(level, pos.x(), pos.y(), pos.z(), pickupStack);
+                              case CUPRIC_TORCH -> new CupricTorch(level, pos.x(), pos.y(), pos.z(), pickupStack);
                           };
                           projectile.setBaseDamage(type.getDamage());
                           projectile.pickup = AbstractArrow.Pickup.ALLOWED;

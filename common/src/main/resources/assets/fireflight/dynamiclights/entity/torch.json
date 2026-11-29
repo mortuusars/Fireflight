@@ -3,7 +3,9 @@
     "type": [
       "fireflight:torch",
       "fireflight:soul_torch",
-      "fireflight:redstone_torch"
+      "fireflight:redstone_torch",
+      "fireflight:copper_torch",
+      "fireflight:cupric_torch"
     ]
   },
   "luminance": {

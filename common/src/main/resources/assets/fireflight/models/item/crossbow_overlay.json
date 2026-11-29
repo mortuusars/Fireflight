@@ -24,6 +24,20 @@
         "fireflight:torch_type": 0.3
       },
       "model": "fireflight:item/crossbow/redstone_torch"
+    },
+    {
+      "predicate": {
+        "charged": 1,
+        "fireflight:torch_type": 0.4
+      },
+      "model": "fireflight:item/crossbow/copper_torch"
+    },
+    {
+      "predicate": {
+        "charged": 1,
+        "fireflight:torch_type": 0.5
+      },
+      "model": "fireflight:item/crossbow/cupric_torch"
     }
   ]
 }

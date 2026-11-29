@@ -23,6 +23,8 @@ public class NeoForgeClientEvents {
         event.registerEntityRenderer(Fireflight.EntityTypes.TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.TORCH));
         event.registerEntityRenderer(Fireflight.EntityTypes.SOUL_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.SOUL_TORCH));
         event.registerEntityRenderer(Fireflight.EntityTypes.REDSTONE_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.REDSTONE_TORCH));
+        event.registerEntityRenderer(Fireflight.EntityTypes.COPPER_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.COPPER_TORCH));
+        event.registerEntityRenderer(Fireflight.EntityTypes.CUPRIC_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.CUPRIC_TORCH));
     }
 
 //    @SubscribeEvent

@@ -20,6 +20,8 @@ public class FireflightFabricClient implements ClientModInitializer {
         EntityRendererRegistry.register(Fireflight.EntityTypes.TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.TORCH));
         EntityRendererRegistry.register(Fireflight.EntityTypes.SOUL_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.SOUL_TORCH));
         EntityRendererRegistry.register(Fireflight.EntityTypes.REDSTONE_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.REDSTONE_TORCH));
+        EntityRendererRegistry.register(Fireflight.EntityTypes.COPPER_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.COPPER_TORCH));
+        EntityRendererRegistry.register(Fireflight.EntityTypes.CUPRIC_TORCH.get(), context -> new TorchArrowRenderer(context, TorchType.CUPRIC_TORCH));
 
 //        ModelLoadingPlugin.register(context -> context.addModels(
 //              FireflightClient.Models.BOW_FULL.id(),
