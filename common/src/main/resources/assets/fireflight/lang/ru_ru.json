@@ -2,6 +2,8 @@
   "entity.fireflight.torch": "Факел",
   "entity.fireflight.soul_torch": "Факел душ",
   "entity.fireflight.redstone_torch": "Редстоуновый факел",
+  "entity.fireflight.copper_torch": "Медный факел",
+  "entity.fireflight.cupric_torch": "Факел купороса",
 
   "advancement.fireflight.shoot_torch.title": "Почти 299792458 м/с",
   "advancement.fireflight.shoot_torch.description": "Освети местность, выстрелив факелом с расстояния не менее 50 блоков",
@@ -26,6 +28,9 @@
 
   "fireflight.configuration.redstone_torch": "Редстоуновый факел",
   "fireflight.configuration.slowness_effect_duration": "Длительность эффекта Замедления",
+
+  "fireflight.configuration.copper_torch": "Медный/Купоросный факел",
+  "fireflight.configuration.poison_effect_duration": "Длительность эффекта Замедления",
 
   "fireflight.configuration.render_torch": "Факел отрисовки",
   "fireflight.configuration.render_torch_as_overlay": "Отрисовывает факел как оверлей"
